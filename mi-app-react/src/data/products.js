@@ -1,0 +1,140 @@
+export const menuCategories = [
+  { id: 'todos', name: 'Todos los productos', icon: '✨' },
+  { id: 'cafes', name: 'Bebidas Calientes', icon: '☕' },
+  { id: 'frias', name: 'Bebidas Frías', icon: '🧋' },
+  { id: 'muffins', name: 'Muffins & Repostería', icon: '🧁' },
+  { id: 'especiales', name: 'Especiales Gatunos', icon: '🐾' }
+];
+
+export const productsData = [
+  {
+    id: 'latte-gatuno',
+    name: 'Café Latte Gatuno',
+    category: 'cafes',
+    price: 4.80,
+    currency: '€',
+    emoji: '☕',
+    badge: 'Favorito',
+    image: 'https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=600&q=80',
+    description: 'Espresso de tueste medio con leche cremosa vaporizada y arte latte en 3D en forma de carita o huella de gatito.',
+    ingredients: 'Espresso Arábica 100%, Leche entera/avena/almendras, Cacao en polvo',
+    dietary: ['Opción Vegana', 'Arte Latte 3D']
+  },
+  {
+    id: 'capuchino-bigotes',
+    name: 'Capuchino Bigotes',
+    category: 'cafes',
+    price: 4.50,
+    currency: '€',
+    emoji: '🐱',
+    badge: 'Popular',
+    image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80',
+    description: 'Capuchino clásico aterciopelado decorado con canela orgánica dibujando unos bigotitos adorables.',
+    ingredients: 'Doble espresso, Leche emulsionada densa, Canela de Ceilán',
+    dietary: ['Opción Sin Lactosa']
+  },
+  {
+    id: 'muffin-atun-humano',
+    name: 'Muffin Salado de Atún & Queso',
+    category: 'muffins',
+    price: 3.90,
+    currency: '€',
+    emoji: '🧁',
+    badge: 'Especialidad',
+    image: 'https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?auto=format&fit=crop&w=600&q=80',
+    description: '¡El favorito de la casa! Muffin horneado con atún suave, queso gruyère y hierbas finas. (Para humanos 😉).',
+    ingredients: 'Harina de trigo sarraceno, Atún claro, Queso gruyère, Cebollino fresco',
+    dietary: ['Receta Artesanal']
+  },
+  {
+    id: 'muffin-arandanos-crema',
+    name: 'Muffin Miau de Arándanos & Vainilla',
+    category: 'muffins',
+    price: 3.60,
+    currency: '€',
+    emoji: '🫐',
+    badge: 'Dulce',
+    image: 'https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&fit=crop&w=600&q=80',
+    description: 'Muffin esponjoso relleno de arándanos silvestres y corazón de crema pastelera de vainilla de Madagascar.',
+    ingredients: 'Arándanos frescos, Vainilla bourbon, Harina orgánica, Mantequilla artesana',
+    dietary: ['Vegetariano', 'Horneado Diario']
+  },
+  {
+    id: 'galletas-vainilla',
+    name: 'Galletas de Vainilla Patita Feliz',
+    category: 'muffins',
+    price: 2.80,
+    currency: '€',
+    emoji: '🍪',
+    badge: 'Cute',
+    image: 'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=600&q=80',
+    description: 'Galletitas crujientes de mantequilla con forma de huellita felina, glaseadas en delicado tono rosa pastel.',
+    ingredients: 'Mantequilla pura, Vainilla natural, Harina de trigo, Glaseado de remolacha natural',
+    dietary: ['Vegetariano', 'Pack de 2']
+  },
+  {
+    id: 'chocolate-peludo',
+    name: 'Chocolate Caliente Peludo',
+    category: 'cafes',
+    price: 5.20,
+    currency: '€',
+    emoji: '🍫',
+    badge: 'Cozy',
+    image: 'https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=600&q=80',
+    description: 'Chocolate belga 70% fundido coronado con una generosa nube de malvaviscos en forma de gato y sirope de caramelo salado.',
+    ingredients: 'Cacao belga, Malvaviscos artesanales, Nata fresca montada, Flor de sal',
+    dietary: ['Sin Gluten', 'Extra Confort']
+  },
+  {
+    id: 'te-manzanilla-miel',
+    name: 'Té de Manzanilla & Miel Ronroneo',
+    category: 'cafes',
+    price: 3.50,
+    currency: '€',
+    emoji: '🫖',
+    badge: 'Relax',
+    image: 'https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=600&q=80',
+    description: 'Infusión relajante de flores de manzanilla silvestre, lavanda calmante y un toque de miel de azahar ecológica.',
+    ingredients: 'Manzanilla flor entera, Flor de lavanda, Miel de azahar, Rodaja de manzana deshidratada',
+    dietary: ['Sin Cafeína', '100% Orgánico']
+  },
+  {
+    id: 'iced-matcha-miau',
+    name: 'Iced Matcha Latte Miau',
+    category: 'frias',
+    price: 5.00,
+    currency: '€',
+    emoji: '🍵',
+    badge: 'Matcha',
+    image: 'https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=600&q=80',
+    description: 'Matcha ceremonial japonés grado Uji con leche de avena fría y espuma de fresas rosas en degradé.',
+    ingredients: 'Té Matcha Uji, Bebida de avena barista, Puré de fresa natural, Hielo en cubos con flores comestibles',
+    dietary: ['100% Vegano', 'Antioxidante']
+  },
+  {
+    id: 'smoothie-fresa-muffin',
+    name: 'Smoothie Rosa Dulce Muffin',
+    category: 'frias',
+    price: 4.90,
+    currency: '€',
+    emoji: '🍓',
+    badge: 'Refrescante',
+    image: 'https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=600&q=80',
+    description: 'Batido cremoso de fresas, plátano, yogur griego y crumble crujiente de muffin por encima.',
+    ingredients: 'Fresas del huerto, Plátano, Yogur cremoso, Galleta desmenuzada',
+    dietary: ['Vegetariano', 'Rico en Vitaminas']
+  },
+  {
+    id: 'treat-michi-snack',
+    name: 'Snack Apto para Gatitos (Para compartir)',
+    category: 'especiales',
+    price: 2.00,
+    currency: '€',
+    emoji: '🐟',
+    badge: 'Para Michis',
+    image: 'https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=600&q=80',
+    description: 'Tubito de golosina cremosa 100% segura para gatos. ¡Dásela a tu gatito favorito mientras estás en el café!',
+    ingredients: 'Salmón puro, Caldo nutritivo, Vitaminas taurina y Omega 3',
+    dietary: ['Solo para Gatos', 'Aprobado por Veterinarios']
+  }
+];
